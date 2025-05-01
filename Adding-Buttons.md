@@ -2,8 +2,8 @@ To add buttons, you can use the default example below
 
 ```
 {
-      id:               'do-else',
-      label:            'Do Something Else',
+      id:               'example',
+      label:            'Example',
       url:              'https://example.com',
       showInMiniSidebar: true,
       svg: `<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
